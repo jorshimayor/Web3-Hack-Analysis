@@ -9,19 +9,26 @@ This scaffold turns a single-project audit repo into a reusable workspace for in
 - Support multiple PoCs per target as the research deepens.
 - Leave room for non-EVM ecosystems such as Solana, Aptos, and Algorand.
 
+## Fundamentals
+
+Start with [ERC-20 tokens](fundamentals/erc-20/) and [ERC-4626 vaults](fundamentals/erc-4626/) before working through the EVM cases. The [reading guide](fundamentals/) connects both standards to the existing vault case study.
+
 ## Layout
 
 ```text
 web3-hack-analysis-template/
-├── chains/
-│   ├── evm/
-│   │   ├── template/
-│   │   ├── belong/
-│   │   ├── erc4626-inflation-attack/
-│   │   └── ups/
-│   ├── solana/
-│   ├── aptos/
-│   └── algorand/
+├── fundamentals/
+│   ├── erc-20/
+│   └── erc-4626/
+└── chains/
+    ├── evm/
+    │   ├── template/
+    │   ├── belong/
+    │   ├── erc4626-inflation-attack/
+    │   └── ups/
+    ├── solana/
+    ├── aptos/
+    └── algorand/
 ```
 
 ## EVM Conventions
